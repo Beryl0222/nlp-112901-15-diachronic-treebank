@@ -1,0 +1,142 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "transcription",
+      "namespace": "hills",
+      "received_order": 1,
+      "title": "古语抄本 A p5",
+      "text": "早行者至橋𣘺。\n記其行而不識名。异体字两个邻接字符都依原件登记。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "transcription",
+      "namespace": "hills",
+      "received_order": 2,
+      "title": "方言近代平行本 B p9",
+      "text": "一早赶路的已到桥头。抄手把那位赶路人的走法记下了。同行名字没有记。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "tokens",
+      "namespace": "fine",
+      "received_order": 3,
+      "title": "词界记录 F1",
+      "text": "第1句 早/行/者/至/橋𣘺，第2句 記/其/行/而/不/識/名，第二句“記”的主语为空节点，位置在句首。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "tokens",
+      "namespace": "coarse",
+      "received_order": 4,
+      "title": "词界记录 C1",
+      "text": "早行者/至/橋𣘺。記/其行/而/不識/名，第二句不填实词主语。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "dependencies",
+      "namespace": "fine",
+      "received_order": 5,
+      "title": "细粒度依存 F2",
+      "text": "早修饰行，者名物化行，至以者为主体。記支配第2句空主语及行，行的领属为其。記与識相连，名为識的论元。",
+      "references": [
+        "r03"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "dependencies",
+      "namespace": "coarse",
+      "received_order": 6,
+      "title": "粗粒度依存 C2",
+      "text": "早行者作为至的主体。其行作为記的对象。名被标成記的并列对象，同时另有一条把名挂到不識。",
+      "references": [
+        "r04"
+      ]
+    },
+    {
+      "id": "r07",
+      "kind": "alignment",
+      "namespace": "parallel",
+      "received_order": 7,
+      "title": "旧平行关系 P1",
+      "text": "第2句对齐 B p9 后两句，B 的抄手是译者补出。两句分属可独立发布的 B-2 与 B-3。",
+      "references": [
+        "r01",
+        "r02",
+        "r05",
+        "r06"
+      ]
+    },
+    {
+      "id": "r08",
+      "kind": "release",
+      "namespace": "fine",
+      "received_order": 8,
+      "title": "论文引用 R-F1",
+      "text": "第2句“名”的头部是粗粒度词不識；曾引用旧转换结果做跨语言否定比较。",
+      "references": [
+        "r06",
+        "r07"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "decision",
+      "namespace": "hills",
+      "received_order": 9,
+      "title": "专家裁决 D1",
+      "text": "第2句“其行”可作一词。名只能作为識的论元，若“不識”不合词应保留否定依存。抄本没有明确抄手。",
+      "references": [
+        "r03",
+        "r04",
+        "r05",
+        "r06"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "decision",
+      "namespace": "parallel",
+      "received_order": 10,
+      "title": "译本切段复核 D2",
+      "text": "B-2 与 B-3 目前只能各自引用，尚未确认后句“同行”指的是抄本的哪个人。",
+      "references": [
+        "r07",
+        "r09"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "transcription",
+      "namespace": "coast",
+      "received_order": 11,
+      "title": "独立抄本 A p5",
+      "text": "早行者至關。姓名另刻于關門。页码相同，出版社和实体原件不同。",
+      "references": []
+    },
+    {
+      "id": "r12",
+      "kind": "release",
+      "namespace": "coarse",
+      "received_order": 12,
+      "title": "独立引用 R-C2",
+      "text": "另一研究引用首句主体早行者，并未比较第2句。",
+      "references": [
+        "r04",
+        "r06"
+      ]
+    }
+  ]
+}
